@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/G0uth9m/leetstreak/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/G0uth9m/leetstreak/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/G0uth9m/leetstreak/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/G0uth9m/leetstreak/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/G0uth9m/leetstreak/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/G0uth9m/leetstreak/tree/master/0633-sum-of-square-numbers) |
 ## Greedy
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/G0uth9m/leetstreak/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/G0uth9m/leetstreak/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/G0uth9m/leetstreak/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/G0uth9m/leetstreak/tree/master/0345-reverse-vowels-of-a-string) |
 | [0412-fizz-buzz](https://github.com/G0uth9m/leetstreak/tree/master/0412-fizz-buzz) |
 | [0583-delete-operation-for-two-strings](https://github.com/G0uth9m/leetstreak/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/G0uth9m/leetstreak/tree/master/1143-longest-common-subsequence) |
