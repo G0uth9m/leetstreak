@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/G0uth9m/leetstreak/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/G0uth9m/leetstreak/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/G0uth9m/leetstreak/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/G0uth9m/leetstreak/tree/master/0392-is-subsequence) |
 | [0633-sum-of-square-numbers](https://github.com/G0uth9m/leetstreak/tree/master/0633-sum-of-square-numbers) |
 ## Greedy
 |  |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/G0uth9m/leetstreak/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/G0uth9m/leetstreak/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/G0uth9m/leetstreak/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/G0uth9m/leetstreak/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/G0uth9m/leetstreak/tree/master/0412-fizz-buzz) |
 | [0583-delete-operation-for-two-strings](https://github.com/G0uth9m/leetstreak/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/G0uth9m/leetstreak/tree/master/1143-longest-common-subsequence) |
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/G0uth9m/leetstreak/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/G0uth9m/leetstreak/tree/master/0338-counting-bits) |
 | [0343-integer-break](https://github.com/G0uth9m/leetstreak/tree/master/0343-integer-break) |
+| [0392-is-subsequence](https://github.com/G0uth9m/leetstreak/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/G0uth9m/leetstreak/tree/master/0509-fibonacci-number) |
 | [0583-delete-operation-for-two-strings](https://github.com/G0uth9m/leetstreak/tree/master/0583-delete-operation-for-two-strings) |
 | [0746-min-cost-climbing-stairs](https://github.com/G0uth9m/leetstreak/tree/master/0746-min-cost-climbing-stairs) |
