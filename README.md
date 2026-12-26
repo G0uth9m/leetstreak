@@ -183,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/G0uth9m/leetstreak/tree/master/0279-perfect-squares) |
 | [0326-power-of-three](https://github.com/G0uth9m/leetstreak/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/G0uth9m/leetstreak/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/G0uth9m/leetstreak/tree/master/0343-integer-break) |
 | [0412-fizz-buzz](https://github.com/G0uth9m/leetstreak/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/G0uth9m/leetstreak/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/G0uth9m/leetstreak/tree/master/0633-sum-of-square-numbers) |
@@ -279,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/G0uth9m/leetstreak/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/G0uth9m/leetstreak/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/G0uth9m/leetstreak/tree/master/0338-counting-bits) |
+| [0343-integer-break](https://github.com/G0uth9m/leetstreak/tree/master/0343-integer-break) |
 | [0509-fibonacci-number](https://github.com/G0uth9m/leetstreak/tree/master/0509-fibonacci-number) |
 | [0583-delete-operation-for-two-strings](https://github.com/G0uth9m/leetstreak/tree/master/0583-delete-operation-for-two-strings) |
 | [0746-min-cost-climbing-stairs](https://github.com/G0uth9m/leetstreak/tree/master/0746-min-cost-climbing-stairs) |
